@@ -1,0 +1,36 @@
+# Android/Gradle
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.aab
+
+# Note: local.properties is already tracked in version control.
+# To stop tracking it, run: git rm --cached local.properties
+# It should not be committed as it contains machine-specific SDK paths.
+
+# C++ / Native
+*.o
+*.so
+*.a
+*.dylib
+
+# IDE files
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+
+# Keystore (security)
+*.jks
+*.keystore
